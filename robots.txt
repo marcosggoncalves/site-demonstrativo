@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://www.gonsultecnologia.com.br/sitemap.xml
